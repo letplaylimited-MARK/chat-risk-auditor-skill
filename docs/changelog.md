@@ -2,6 +2,31 @@
 
 All notable changes to this skill will be documented in this file.
 
+## [2.0.0] - 2025-03-30
+
+### Major Refactor
+
+**架构升级**：
+- 引入三层过滤判定流程：关键词命中 → 排除语境 → 语义确认
+- 风险模块独立定义，支持单独维护
+- 新增排除语境白名单机制
+
+**防污染机制**：
+- LINE 排除白名单：line teruk/slow/bad/good/pickup line/neck line
+- WA 排除白名单：waalaikum/wa'alaikum
+- gen 排除白名单：gen z/ai gen/generation
+- 金钱类排除规则：自我陈述/否定语义/成本描述
+
+**判定原则**：
+- 有疑即排除：任何存疑的记录，一律不命中
+- 宁漏勿错：宁可漏掉可疑记录，绝不误判正常内容
+- 语境优先：排除语境 > 命中关键词
+
+**新增内容**：
+- 回归样本集定义
+- 防污染机制文档
+- 后续维护建议
+
 ## [1.1.0] - 2025-03-30
 
 ### Fixed
